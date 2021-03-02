@@ -2,4 +2,4 @@
 
 | Releases | Release date |
 |--|--|
-| 1.0 | 1st March 2021 |
+| 1.0.0 | 1st March 2021 |
